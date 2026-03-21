@@ -32,7 +32,8 @@ Cassian is a leading Illyrian commander and one of the emotional centers of the 
 ## Connections
 - Deeply tied to **[Nesta Archeron](Nesta Archeron.md)**.
 - Loyal to **[Rhysand](Rhysand.md)** and the Inner Circle.
-- Strongly associated with **[Night Court Guide](../Places/Night Court Guide.md)**, especially Illyria and the House of Wind.
+- Strongly associated with **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**, especially Illyria and the House of Wind.
+- Famously unwelcome in the **Summer Court** after a drunken, naked display of showing off ended with him accidentally destroying a building and earning himself a ban.
 
 ## DM Notes
 - Best used as a martial patron who feels emotionally real instead of purely military.

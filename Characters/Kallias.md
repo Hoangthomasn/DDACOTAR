@@ -30,7 +30,7 @@ Kallias is the High Lord of the **Winter Court** and a major recurring ruler in 
 - Must weigh caution against necessary trust.
 
 ## Connections
-- Rules the **[Winter Court Guide](../Places/Winter Court Guide.md)**.
+- Rules the **[Winter Court Guide](../Places/Winter Court/Winter Court Guide.md)**.
 - Closely tied to **[Viviane](Viviane.md)**.
 
 ## DM Notes

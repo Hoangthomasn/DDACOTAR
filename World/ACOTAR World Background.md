@@ -29,27 +29,27 @@ That means:
 
 Each court reflects a different atmosphere, power base, and political identity:
 
-1. **[Night Court](../Places/Night Court Guide.md)**
+1. **[Night Court](../Places/Night Court/Night Court Overview.md)**
    - Hidden cities, secret power, Illyrian military culture, and layered internal politics.
    - Home to **Velaris**, the **House of Wind**, and many of the most important ACOSF-era story threads.
 
-2. **[Spring Court](../Places/Spring Court & Key Characters.md)**
+2. **[Spring Court](../Places/Spring Court/Spring Court Overview.md)**
    - Blooming meadows, rivers, gardens, and beauty shadowed by collapse and unresolved damage.
    - Still ruled by **[Tamlin](../Characters/Tamlin.md)**, but no longer the dominant center it was earlier in the series.
 
-3. **[Summer Court](../Places/Summer Court Guide.md)**
+3. **[Summer Court](../Places/Summer Court/Summer Court Guide.md)**
    - Sunlit coasts, trade, sea power, and rich diplomacy.
 
-4. **[Autumn Court](../Places/Autumn Court Guide.md)**
+4. **[Autumn Court](../Places/Autumn Court/Autumn Court Overview.md)**
    - Amber forests, dangerous family politics, and strategic tension with the other courts.
 
-5. **[Winter Court](../Places/Winter Court Guide.md)**
+5. **[Winter Court](../Places/Winter Court/Winter Court Overview.md)**
    - Snow, endurance, hard alliances, and strong defensive culture.
 
-6. **[Day Court](../Places/Day Court Guide.md)**
+6. **[Day Court](../Places/Day Court/Day Court Overview.md)**
    - Light, learning, law, and hidden knowledge.
 
-7. **[Dawn Court](../Places/Dawn Court Guide.md)**
+7. **[Dawn Court](../Places/Dawn Court/Dawn Court Overview.md)**
    - Healing, scholarship, balance, and quiet influence.
 
 ---
@@ -77,6 +77,6 @@ Each court reflects a different atmosphere, power base, and political identity:
 - **Velaris**: A hidden city in the Night Court and one of the most important locations in the ACOSF-era setting.
 - **House of Wind**: A major Night Court location tied to Nesta's story, training, healing, and political isolation.
 - **Illyria**: A key region for military power, tradition, and reform tension.
-- **[Spring Court Estate](../Places/Spring Court Estate.md)**: Tamlin's seat of power and a symbol of the Spring Court's decline.
+- **[Spring Court Estate](../Places/Spring Court/Spring Court Estate.md)**: Tamlin's seat of power and a symbol of the Spring Court's decline.
 - **[The Borderlands](../Places/The Borderlands.md)**: The area nearest the Wall, where the human world and fae world press closest together.
 - **[Prythian Locations](Prythian Locations.md)**: Master list of major known places across the fae realm.

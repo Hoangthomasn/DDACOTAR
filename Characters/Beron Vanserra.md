@@ -30,7 +30,7 @@ Beron Vanserra is the High Lord of the **Autumn Court** and one of the harshest 
 - Family politics make his rule brittle beneath its violence.
 
 ## Connections
-- Rules the **[Autumn Court Guide](../Places/Autumn Court Guide.md)**.
+- Rules the **[Autumn Court Guide](../Places/Autumn Court/Autumn Court Guide.md)**.
 - Father of **[Lucien vanserra](Lucien vanserra.md)** and **[Eris Vanserra](Eris Vanserra.md)**.
 
 ## DM Notes

@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Day Court. In the **A Court o
 
 - Seasonal theme: revelation, order, brilliance, knowledge, and judgment.
 - Emotional tone: sophisticated, exacting, polished, and proud.
-- Ruling power: **[Helion Spell-Cleaver](../Characters/Helion Spell-Cleaver.md)**, High Lord of the Day Court, alongside legal authorities, scholars, and noble patrons.
+- Ruling power: **[Helion Spell-Cleaver](../../Characters/Helion Spell-Cleaver.md)**, High Lord of the Day Court, alongside legal authorities, scholars, and noble patrons.
 - Primary story function: a court where information, truth, and interpretation are forms of power.
 - Campaign fantasy: sunlit archives, desert ruins, legal intrigue, observatories, and dangerous enlightenment.
 
@@ -64,7 +64,12 @@ The Day Court's economy is based on **learning, administration, precision craft,
 
 ## Settlements and Cities
 
-### Solaris
+### [Day Court Palace](Day Court Palace.md)
+- Canon-style anchor location.
+- Ceremonial and political seat of Day Court rule.
+- Good for legal intrigue, trials, revelations, and policy battles.
+
+### [Solaris](Solaris.md)
 - DM expansion capital city.
 - A city of courts, academies, observatories, and dazzling public plazas.
 - Good for legal intrigue, scholarly factions, and elite patronage.

@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Night Court. In the **A Court
 
 - Seasonal theme: secrecy, stars, shadow, freedom, fear, and hidden identity.
 - Emotional tone: divided, alluring, dangerous, and emotionally intense.
-- Ruling power: **[Rhysand](../Characters/Rhysand.md)**, High Lord of the Night Court, whose domain includes both beauty and terror.
+- Ruling power: **[Rhysand](../../Characters/Rhysand.md)**, High Lord of the Night Court, whose domain includes both beauty and terror.
 - Primary story function: the most internally contrasted court in Prythian and one of the central engines of the ACOSF-era setting.
 - Campaign fantasy: hidden cities, mountain keeps, underground tyranny, warrior camps, and secret rescue networks.
 
@@ -65,7 +65,7 @@ The Night Court's economy is split between **urban arts and trade, mountain mili
 
 ## Regions and Settlements
 
-### Velaris
+### [Velaris](Velaris.md)
 - Canon anchor city.
 - The hidden City of Starlight and one of the most beloved urban settings in the world.
 - Best used for sanctuary, art, found-family politics, and elegant intrigue.
@@ -75,12 +75,12 @@ The Night Court's economy is split between **urban arts and trade, mountain mili
 - A dark subterranean seat of cruelty, fear, and political performance.
 - Best used for intimidation, secret bargains, and oppressive court scenes.
 
-### House of Wind
+### [House of Wind](House of Wind.md)
 - Canon anchor location.
 - A mountain residence tied to power, training, and emotional high points.
 - Good for elite hospitality, strategy scenes, and character drama.
 
-### Moonstone Palace
+### [Moonstone Palace](Moonstone Palace.md)
 - Canon anchor location.
 - A formal residence with ceremonial and political use.
 - Good for major audiences and state-level scenes.

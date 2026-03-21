@@ -27,12 +27,12 @@ Feyre Archeron is a former mortal huntress who becomes one of the most important
 ## Weaknesses And Tensions
 - Carries trauma from war and captivity.
 - Can become overprotective when family is threatened.
-- Her history with the Spring Court complicates later politics.
+- Her history with the Spring Court complicates later politics, especially because its present decline cannot be separated from what happened there.
 
 ## Connections
 - Sister to **[Nesta Archeron](Nesta Archeron.md)** and **[Elain Archeron](Elain Archeron.md)**.
 - Closely tied to **[Rhysand](Rhysand.md)** and the **Night Court**.
-- Earlier drawn into the **[Spring Court](../Places/Spring Court & Key Characters.md)** through **[Tamlin](Tamlin.md)**.
+- Earlier drawn into the **[Spring Court](../Places/Spring Court/Spring Court Overview.md)** through **[Tamlin](Tamlin.md)**, whose court remains one of the clearest examples of beauty turned unsafe.
 
 ## DM Notes
 - Best used when you want emotional stakes to feel personal rather than abstract.

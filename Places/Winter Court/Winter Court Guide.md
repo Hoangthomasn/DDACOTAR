@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Winter Court. In the **A Cour
 
 - Seasonal theme: endurance, stillness, memory, and survival.
 - Emotional tone: restrained, honorable, severe, and quietly compassionate.
-- Ruling power: **[Kallias](../Characters/Kallias.md)**, High Lord of the Winter Court, supported by disciplined strongholds and resilient local leadership.
+- Ruling power: **[Kallias](../../Characters/Kallias.md)**, High Lord of the Winter Court, supported by disciplined strongholds and resilient local leadership.
 - Primary story function: a realm where beauty and danger are equally sharpened by cold.
 - Campaign fantasy: snowbound keeps, ice roads, long nights, mutual dependence, and old winter magic.
 
@@ -63,7 +63,7 @@ The Winter Court's economy depends on **preservation, endurance industries, and 
 
 ## Settlements and Strongholds
 
-### Frosthold
+### [Frosthold](Frosthold.md)
 - DM expansion capital keep.
 - A fortress-city of blue ice walls, heated halls, and disciplined guard lines.
 - Good for defense politics, embassy missions, and siege play.

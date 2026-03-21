@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Autumn Court. In the **A Cour
 
 - Seasonal theme: decline, harvest, firelight, inheritance, and predation.
 - Emotional tone: elegant, tense, suspicious, and brutal beneath ceremony.
-- Ruling power: **[Beron Vanserra](../Characters/Beron Vanserra.md)**, an entrenched High Lord ruling through fear, bloodline pressure, and noble hierarchy.
+- Ruling power: **[Beron Vanserra](../../Characters/Beron Vanserra.md)**, an entrenched High Lord ruling through fear, bloodline pressure, and noble hierarchy.
 - Primary story function: a court of legacy, family rivalry, and controlled violence.
 - Campaign fantasy: amber forests, noble feuds, hidden knives, hunting lodges, and old vows.
 
@@ -66,7 +66,12 @@ The Autumn Court's economy is built on **landed wealth, hunting, timber, orchard
 
 ## Settlements and Strongholds
 
-### Emberhall
+### [The Forest House](The Forest House.md)
+- Canon anchor location.
+- Main seat of rule and noble power in the Autumn Court.
+- Good for succession conflict, formal dinners, family pressure, and aristocratic horror.
+
+### [Emberhall](Emberhall.md)
 - DM expansion capital-style seat.
 - A manor-city of noble halls, red-leaf avenues, and heavily watched courtyards.
 - Good for succession disputes, formal dinners, and hidden vendettas.
