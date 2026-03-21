@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Summer Court. In the **A Cour
 
 - Seasonal theme: heat, brilliance, pleasure, wealth, and tides.
 - Emotional tone: welcoming, sensuous, proud, and easily offended.
-- Ruling power: **[Tarquin](../Characters/Tarquin.md)**, High Lord of the Summer Court, alongside noble houses, harbor authorities, and merchant power.
+- Ruling power: **[Tarquin](../../Characters/Tarquin.md)**, High Lord of the Summer Court, alongside noble houses, harbor authorities, merchant power, and the counsel of his cousins **Cressida** and **Varian**.
 - Primary story function: a court of trade, sea power, splendor, and vulnerability to invasion.
 - Campaign fantasy: glittering ports, sea routes, pearl markets, palace intrigue, storms, pirates, and courtly diplomacy.
 
@@ -17,7 +17,7 @@ The Summer Court should feel vivid and alive. Salt air, polished stone, bright c
 
 At the table, the Summer Court is excellent for campaigns where elegance, trade, and public celebration exist right beside espionage, smuggling, and threats from the sea.
 
-In the ACOSF era, it should also feel like a court still measuring who can be trusted after war, betrayal, and shifting alliances.
+In the ACOSF era, it should also feel like a court still measuring who can be trusted after war, betrayal, and shifting alliances. Tarquin is the youngest of the major High Lords, one of the most progressive among them, and often underestimated by older rulers who mistake fairness for naivete.
 
 ## Landscape and Geography
 
@@ -48,6 +48,7 @@ In the ACOSF era, it should also feel like a court still measuring who can be tr
 ### How Rule Feels On The Ground
 - The court expects public dignity and smooth etiquette.
 - Wealth and status matter, but service to trade and defense matters too.
+- Tarquin is widely regarded by his own subjects as a fair and just ruler who genuinely cares about his people.
 - Cities feel cosmopolitan; remote islands feel more practical and hardened.
 
 ## Economy
@@ -58,7 +59,7 @@ The Summer Court's economy is based on **trade, shipping, luxury goods, and mari
 - Sea trade, port taxes, harbor services, and merchant contracts.
 - Fishing fleets, pearl divers, coral carvers, and shipbuilders.
 - Perfumes, citrus oils, tropical fruit, wine, silk, dyed cloth, and jewelry.
-- Naval defense, private charters, and escort fleets.
+- Naval defense, private charters, escort fleets, and the strongest navy among the courts.
 
 ### Exports
 - Pearls, coral work, shells, fine glass, sea-silk, and jewelry.
@@ -70,12 +71,12 @@ The Summer Court's economy is based on **trade, shipping, luxury goods, and mari
 
 ## Settlements and Cities
 
-### Adriata
+### [Adriata](Adriata.md)
 - Canon anchor city and the most iconic Summer Court location.
-- A radiant port city of sea walls, markets, pleasure gardens, and noble compounds.
+- The capital of the Summer Court, a radiant Mediterranean coastal city of sea walls, markets, pleasure gardens, and noble compounds.
 - Best used for diplomacy, festivals, invasions, high-stakes theft, and urban intrigue.
 
-### Summer Court Palace
+### [Summer Court Palace](Summer Court Palace.md)
 - Canon anchor location.
 - Seat of rule, ceremony, and state-level negotiation.
 - Best used for formal audiences, masked events, secret archives, and elite politics.
@@ -129,10 +130,15 @@ The Summer Court's economy is based on **trade, shipping, luxury goods, and mari
 - Wind-lashed outposts used for warning beacons and naval scouts.
 - Good for pirate dens, military secrets, and survival play.
 
+## Misc Court Events And Rumors
+
+- **[Cassian](../../Characters/Cassian.md)** is banned from the Summer Court after getting drunk, stripping naked, showing off, and accidentally destroying a building.
+- Depending on tone, locals may treat the story as scandal, comedy, or proof that even powerful Night Court allies can behave like disasters when left unsupervised.
+
 ## Key Characters For A Summer Court Campaign
 
 ### High Lord or Summer Ruler
-- Best DM use: elegant patron, proud ally, or politically vulnerable ruler.
+- Best DM use: elegant patron, proud ally, politically vulnerable ruler, or reform-minded sovereign underestimated by older courts.
 
 ### Harbor Master
 - Oversees tariffs, docking rights, inspections, and city logistics.
@@ -146,6 +152,10 @@ The Summer Court's economy is based on **trade, shipping, luxury goods, and mari
 - Influential leader among coastal guild families.
 - Best DM use: cultural anchor, quest patron, or defender of local custom.
 
+### Cressida or Varian
+- Tarquin's cousins and close advisors within the Summer Court.
+- Best DM use: trusted intermediaries, diplomatic voices, naval or court contacts, and the clearest extensions of Tarquin's rule.
+
 ## Factions Within The Court
 
 ### Palace Nobility
@@ -155,7 +165,7 @@ The Summer Court's economy is based on **trade, shipping, luxury goods, and mari
 - Wants favorable tariffs, secure routes, and influence over court policy.
 
 ### Summer Fleet
-- Wants naval readiness, harbor discipline, and loyalty to the ruler.
+- Wants naval readiness, harbor discipline, and loyalty to the ruler that commands the strongest navy in Prythian.
 
 ### Divers and Reef Guilds
 - Wants protection of local waters, fair contracts, and control over salvage.

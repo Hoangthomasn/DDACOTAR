@@ -29,7 +29,7 @@ Viviane is one of the most important recurring Winter Court nobles and a stabili
 - Must operate within harsh political realities despite her steadiness.
 
 ## Connections
-- Closely tied to **[Kallias](Kallias.md)** and the **[Winter Court Guide](../Places/Winter Court Guide.md)**.
+- Closely tied to **[Kallias](Kallias.md)** and the **[Winter Court Guide](../Places/Winter Court/Winter Court Guide.md)**.
 
 ## DM Notes
 - Best used when you want a courtly NPC who radiates competence rather than spectacle.

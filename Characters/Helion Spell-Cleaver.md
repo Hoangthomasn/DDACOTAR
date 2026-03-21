@@ -30,7 +30,7 @@ Helion Spell-Cleaver is the High Lord of the **Day Court** and one of the most m
 - Secrets around lineage and truth complicate his role.
 
 ## Connections
-- Rules the **[Day Court Guide](../Places/Day Court Guide.md)**.
+- Rules the **[Day Court Guide](../Places/Day Court/Day Court Guide.md)**.
 - Strongly tied to inter-court politics, secrets, and magical research.
 
 ## DM Notes

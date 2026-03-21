@@ -30,7 +30,7 @@ Thesan is the High Lord of the **Dawn Court** and one of Prythian's major rulers
 - Rules through subtle power in a world that often rewards force.
 
 ## Connections
-- Rules the **[Dawn Court Guide](../Places/Dawn Court Guide.md)**.
+- Rules the **[Dawn Court Guide](../Places/Dawn Court/Dawn Court Guide.md)**.
 - Tied to wider High Lord diplomacy and post-war reconstruction.
 
 ## DM Notes

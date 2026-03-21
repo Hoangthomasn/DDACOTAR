@@ -32,7 +32,7 @@ Elain Archeron is the quietest of the Archeron sisters, but in the ACOSF-era set
 ## Connections
 - Sister to **[Feyre Archeron](Feyre Archeron.md)** and **[Nesta Archeron](Nesta Archeron.md)**.
 - Tied to the Archeron family's growing political role.
-- Earlier thematically connected to the beauty of the **[Spring Court](../Places/Spring Court & Key Characters.md)**.
+- Earlier thematically connected to the beauty of the **[Spring Court](../Places/Spring Court/Spring Court Overview.md)**.
 
 ## DM Notes
 - Best used as a character whose silence creates tension, not absence.

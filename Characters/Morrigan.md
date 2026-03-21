@@ -31,7 +31,7 @@ Morrigan, or Mor, is a powerful and politically significant member of the Night 
 
 ## Connections
 - Closely tied to **[Rhysand](Rhysand.md)** and the Inner Circle.
-- Strongly connected to the **Hewn City** and **[Night Court Guide](../Places/Night Court Guide.md)**.
+- Strongly connected to the **Hewn City** and **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**.
 
 ## DM Notes
 - Best used when you want a socially powerful NPC who is far more dangerous than she first appears.
