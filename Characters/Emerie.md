@@ -31,7 +31,7 @@ Emerie is an Illyrian woman and one of the major ACOSF-era recurring characters 
 
 ## Connections
 - Closely tied to **[Nesta Archeron](Nesta Archeron.md)** and **[Gwyn Berdara](Gwyn Berdara.md)**.
-- Strongly connected to Illyria and the **[Night Court Guide](../Places/Night Court Guide.md)**.
+- Strongly connected to Illyria and the **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**.
 
 ## DM Notes
 - Best used when you want reform and resistance to feel grounded in lived experience.

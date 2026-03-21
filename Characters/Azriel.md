@@ -31,7 +31,7 @@ Azriel is the Night Court's spymaster and one of its most dangerous covert opera
 
 ## Connections
 - Member of the Inner Circle with **[Rhysand](Rhysand.md)** and **[Cassian](Cassian.md)**.
-- Tied to covert Night Court operations and **[Night Court Guide](../Places/Night Court Guide.md)**.
+- Tied to covert Night Court operations and **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**.
 
 ## DM Notes
 - Best used when you need an NPC who makes the room feel more dangerous just by being quiet.

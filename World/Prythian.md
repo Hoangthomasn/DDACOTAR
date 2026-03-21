@@ -24,37 +24,43 @@ This vault assumes the default campaign period is **A Court of Silver Flames**, 
 ### Spring Court
 - A land of renewal, flowers, rivers, and cultivated beauty.
 - Ruled by **[Tamlin](../Characters/Tamlin.md)**.
-- Best known in the guidebook through **[Spring Court & Key Characters](../Places/Spring Court & Key Characters.md)**.
+- Best known in the guidebook through **[Spring Court Overview](../Places/Spring Court/Spring Court Overview.md)**.
 
 ### Summer Court
 - A coastal court of sea trade, heat, islands, and brilliant palaces.
 - Ruled by **[Tarquin](../Characters/Tarquin.md)**.
-- Expanded DM chapter: **[Summer Court Guide](../Places/Summer Court Guide.md)**.
+- Best known in the guidebook through **[Summer Court Overview](../Places/Summer Court/Summer Court Overview.md)**.
+- Expanded DM chapter: **[Summer Court Guide](../Places/Summer Court/Summer Court Guide.md)**.
 
 ### Autumn Court
 - A court of forests, embers, noble tension, and dangerous family politics.
 - Ruled by **[Beron Vanserra](../Characters/Beron Vanserra.md)**.
-- Expanded DM chapter: **[Autumn Court Guide](../Places/Autumn Court Guide.md)**.
+- Best known in the guidebook through **[Autumn Court Overview](../Places/Autumn Court/Autumn Court Overview.md)**.
+- Expanded DM chapter: **[Autumn Court Guide](../Places/Autumn Court/Autumn Court Guide.md)**.
 
 ### Winter Court
 - A frozen realm of endurance, snow, and hard-won strength.
 - Ruled by **[Kallias](../Characters/Kallias.md)**.
-- Expanded DM chapter: **[Winter Court Guide](../Places/Winter Court Guide.md)**.
+- Best known in the guidebook through **[Winter Court Overview](../Places/Winter Court/Winter Court Overview.md)**.
+- Expanded DM chapter: **[Winter Court Guide](../Places/Winter Court/Winter Court Guide.md)**.
 
 ### Dawn Court
 - A quieter court associated with healing, scholarship, and emerging mysteries.
 - Ruled by **[Thesan](../Characters/Thesan.md)**.
-- Expanded DM chapter: **[Dawn Court Guide](../Places/Dawn Court Guide.md)**.
+- Best known in the guidebook through **[Dawn Court Overview](../Places/Dawn Court/Dawn Court Overview.md)**.
+- Expanded DM chapter: **[Dawn Court Guide](../Places/Dawn Court/Dawn Court Guide.md)**.
 
 ### Day Court
 - A bright, learned court tied to light, knowledge, and refined culture.
 - Ruled by **[Helion Spell-Cleaver](../Characters/Helion Spell-Cleaver.md)**.
-- Expanded DM chapter: **[Day Court Guide](../Places/Day Court Guide.md)**.
+- Best known in the guidebook through **[Day Court Overview](../Places/Day Court/Day Court Overview.md)**.
+- Expanded DM chapter: **[Day Court Guide](../Places/Day Court/Day Court Guide.md)**.
 
 ### Night Court
 - A powerful and secretive court of darkness, stars, hidden cities, and divided identities.
 - Ruled by **[Rhysand](../Characters/Rhysand.md)**.
-- Expanded DM chapter: **[Night Court Guide](../Places/Night Court Guide.md)**.
+- Best known in the guidebook through **[Night Court Overview](../Places/Night Court/Night Court Overview.md)**.
+- Expanded DM chapter: **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**.
 
 ## Key Connected Pages
 

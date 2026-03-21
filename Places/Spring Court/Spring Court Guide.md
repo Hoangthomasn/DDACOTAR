@@ -5,17 +5,17 @@ This is the **DM-facing campaign chapter** for the Spring Court. In the **A Cour
 
 ## Core Identity
 
-- Seasonal theme: renewal, fertility, beauty, growth, and hidden rot.
-- Emotional tone: welcoming on the surface, tense underneath.
-- Ruling power: **[Tamlin](../Characters/Tamlin.md)**, High Lord of the Spring Court.
-- Primary story function: once the gateway into Prythian, now a weakened border court with unresolved damage and political isolation.
-- Campaign fantasy: enchanted woods, noble secrecy, border danger, social pressure, and beautiful places that may also feel like cages.
+- Seasonal theme: renewal, fertility, beauty, decay beneath bloom, overgrowth, and hidden rot.
+- Emotional tone: beautiful at a glance, but increasingly unwelcoming, feral, and unsafe underneath.
+- Ruling power: **[Tamlin](../../Characters/Tamlin.md)**, High Lord of the Spring Court.
+- Primary story function: once the gateway into Prythian, now a weakened border court where neglect, political isolation, and absent rule have left spring magic unstable.
+- Campaign fantasy: enchanted woods, decaying elegance, abandoned ritual spaces, unguarded roads, border danger, and beautiful places left to grow wild in the wrong ways.
 
 ## What The Spring Court Feels Like
 
-The Spring Court is built on contradiction. It is lovely, fragrant, and full of life, but that beauty often feels curated rather than free. Blossoms open in every season. Rivers are clear, estates are elegant, and roads pass through orchards and fields that seem almost too perfect. Yet beneath that abundance is a mood of tension: rules are often unspoken, loyalty is watched closely, and the court can become possessive of anything it claims.
+The Spring Court is built on contradiction. It is still lovely, fragrant, and full of life, but that life no longer feels tended. It feels left alone too long. Blossoms open in every season. Creeping vines knot around cracked statuary, manor walls, village fences, and roadside stones. Orchards fruit unevenly. Flower beds spill into footpaths. Moss softens old carvings and old warnings alike. Roads pass through fields that still look beautiful from a distance until travelers notice how wild and unkempt they have become. Yet beneath that abundance is a mood of tension: the court feels under-watched and overgrown at the same time, as if beauty is continuing out of habit while order quietly fails around it.
 
-In the ACOSF era, its beauty has outlived its stability. It promises safety and wonder, but now also carries absence, neglect, and the sense that something important has already been broken.
+In the ACOSF era, its beauty has outlived its stability. Tamlin is an absent ruler, and his absence is felt everywhere. His manor stands, but it is no longer properly kept. The surrounding villages and hamlets persist, but they are under-guarded and increasingly anxious. The old rites that kept the court's spring-like magic welcoming, fertile, and safe are neglected or only half-observed. The land is still spring at its core, but that spring has turned overgrown, predatory, and increasingly unsafe. It promises wonder, but now delivers neglect, silence, exposed roads, and the sense that something living has been allowed to grow past its rightful bounds.
 
 ## Landscape and Geography
 
@@ -23,20 +23,20 @@ The Spring Court lies near the **Wall**, making it the court most closely tied t
 
 ### Terrain
 - Rolling meadows covered in wildflowers.
-- Dense green woods full of game trails, streams, and hidden paths.
-- Orchard valleys, herb fields, and cultivated garden belts near noble holdings.
+- Dense green woods full of half-lost game trails, streams, and hidden paths that no longer feel watched or reliably safe.
+- Orchard valleys, herb fields, and old garden belts near noble holdings, many now choked with overgrowth, creeping vines, and neglected hedgerows.
 - Riverlands with old bridges, ferries, and moss-covered ruins.
-- Border forests where the air feels thinner, older, and less welcoming.
+- Border forests where the air feels thinner, older, and more exposed, as if the land knows its guardians are no longer fully present.
 
 ### Climate
 - Usually temperate and soft, with frequent rain and fertile soil.
-- Even when danger rises, the land often remains outwardly beautiful.
-- Storms are more common near the border and in emotionally charged moments tied to court magic.
+- Even when danger rises, the land often remains outwardly beautiful in a way that can feel deceptive.
+- Neglected spring rites allow sudden thorn growth, invasive blossoming, and weather shifts that feel less seasonal than magical and wrong.
 
 ### Travel Feel
-- Roads are passable and often scenic, but can become eerie after sunset.
-- Paths may subtly shift around magic-heavy areas.
-- Travel is easier than in harsher courts, which makes ambush, pursuit, and social escort missions especially workable here.
+- Roads are still passable and scenic in places, but many are poorly patrolled, half-swallowed by roots, lined with sagging hedges, or eerie even in daylight.
+- Paths may subtly shift around magic-heavy areas, especially where wards and seasonal rites have gone unattended.
+- Travel here feels less like crossing civilized territory and more like moving through a beautiful domain that no one is fully tending anymore.
 
 ## Government and Social Order
 
@@ -48,10 +48,11 @@ The Spring Court is ruled as a High Lord's domain centered on personal authority
 - **Local power**: village elders, land stewards, orchard masters, hunt captains, and ward-keepers.
 
 ### How Rule Feels On The Ground
-- Protection and control are often treated as the same thing.
-- Villages expect safety from the High Lord, but that safety can come with heavy obedience.
-- The closer a settlement is to the estate, the more polished and watched it feels.
-- The closer it is to the border, the more practical and suspicious it becomes.
+- Protection and control are often treated as the same thing, but now many settlements feel they are receiving neither consistently.
+- Villages once expected safety from the High Lord, but now many feel that protection thinning into absence.
+- Tamlin's authority still exists in name, but on the ground his rule feels intermittent, delayed, and emotionally distant.
+- The closer a settlement is to the estate, the more it shows the court's faded grandeur, neglect, and tension.
+- The closer it is to the border, the more practical, suspicious, and openly dangerous it becomes.
 
 ## Economy
 
@@ -76,8 +77,8 @@ The Spring Court's economy is rooted in **fertility of land, cultivated beauty, 
 
 ### Money and Trade Tone
 - Most common folk deal in barter, local credit, seasonal obligations, and noble protection.
-- Wealth is visible in noble houses, tailored clothing, decorative halls, and curated hospitality.
-- Markets feel rich without feeling industrial; this court grows, gathers, and refines rather than mass-produces.
+- Wealth is still visible in old noble houses, tailored clothing, and decorative halls, but much of that polish is fraying.
+- Markets feel rich without feeling industrial; this court grows, gathers, and refines rather than mass-produces, though unguarded roads, neglected storehouses, and local fear are making abundance feel less secure than it once did.
 
 ## Settlements and Villages
 
@@ -86,41 +87,41 @@ Some of these locations are **DM expansion settlements** created to make the cou
 ### [Spring Court Estate](Spring Court Estate.md)
 - Canon anchor location.
 - The political and emotional center of the court.
-- Best used for noble intrigue, tense hospitality, secrets, and high-stakes social scenes.
+- Best used for noble intrigue, tense hospitality, abandoned grandeur, vine-choked courtyards, neglected ceremonial spaces, secrets, and high-stakes social scenes.
 
-### [The Borderlands](The Borderlands.md)
+### [The Borderlands](../The Borderlands.md)
 - Canon anchor region.
 - The dangerous threshold between fae beauty and human fear.
-- Best used for patrols, hunts, border incidents, smugglers, and missing-person investigations.
+- Best used for thin patrols, hunts, border incidents, smugglers, missing-person investigations, and the consequences of roads left insufficiently watched.
 
-### [The Gardens](The Gardens.md)
+### [The Gardens](../The Gardens.md)
 - Canon anchor location.
 - A ceremonial and symbolic space where the court presents its most graceful face.
-- Best used for diplomacy, emotional scenes, eavesdropping, and veiled threats.
+- Best used for diplomacy in overgrown beauty, emotional scenes, eavesdropping, neglected rites, and veiled threats hidden beneath blossoms.
 
 ### Briar Hollow
 - DM expansion village.
 - A small farming village built where forest edge meets open meadow.
-- Known for apple orchards, berry wines, and a shrine where villagers leave offerings for favorable weather.
-- Good for village politics, harvest festivals, and early-level mysteries.
+- Known for apple orchards, berry wines, and a shrine where villagers leave offerings for favorable weather and protection, because they no longer trust the court to keep either for them.
+- Good for village politics, fraying harvest traditions, and anxious local mysteries tied to neglected protection rites.
 
 ### Greenbend
 - DM expansion riverside market village.
 - Built around a stone bridge and a slow green river used for local trade.
-- Known for herbalists, ferrymen, basket-makers, and gossip.
-- Good for information gathering, river smuggling, and merchant disputes.
+- Known for herbalists, ferrymen, basket-makers, gossip, and anxious talk of unsafe roads.
+- Good for information gathering, river smuggling, and merchant disputes in a court where governance has thinned and river traffic feels safer than the inland roads.
 
 ### Thornwatch
 - DM expansion border outpost.
 - A fortified settlement of scouts, hunters, and ward-keepers near dangerous woodland.
-- Known for hardened locals, sparse comforts, and rumors of things crossing near the Wall.
+- Known for hardened locals, sparse comforts, failing protections, and rumors of things crossing near the Wall.
 - Good for monster hunts, escort jobs, and grim frontier play.
 
 ### Rosemead
 - DM expansion prosperous hamlet.
 - Surrounded by flower fields, apiaries, and manor-owned vineyards.
-- Known for perfumes, mead, and cultivated nobility influence.
-- Good for court-sponsored festivals, petty scandals, and social intrigue.
+- Known for perfumes, mead, cultivated nobility influence, and flower fields whose beauty has begun to look tangled, invasive, and faintly uncontrolled.
+- Good for strained festivals, petty scandals, and social intrigue where appearances are harder to maintain.
 
 ## Shops and Services
 
@@ -160,8 +161,8 @@ These are **DM-ready businesses** you can drop into Spring Court settlements.
 
 ### The Estate Road
 - The main road leading toward the Spring Court Estate.
-- Lined with sculpted hedges, old trees, and too-perfect resting points.
-- Good for escort scenes, ambushes, and shifting first impressions of the court.
+- Lined with sculpted hedges gone ragged, old trees, and resting points that feel too quiet for comfort.
+- Good for escort scenes, ambushes, abandoned checkpoint discoveries, and shifting first impressions of a court no longer fully guarding its own heart.
 
 ### The Blossom Arch
 - DM expansion landmark.
@@ -176,7 +177,7 @@ These are **DM-ready businesses** you can drop into Spring Court settlements.
 ### The Old Wardstones
 - DM expansion ancient markers near the border.
 - Moss-covered stones etched with old symbols of protection.
-- Good for wall lore, magical failures, and border anomalies.
+- Good for wall lore, magical failures, neglected rites, and border anomalies caused by protections left untended.
 
 ### The Stag's Run
 - DM expansion hunting path through old forest.
@@ -185,32 +186,32 @@ These are **DM-ready businesses** you can drop into Spring Court settlements.
 
 ## Key Characters For A Spring Court Campaign
 
-### [Tamlin](../Characters/Tamlin.md)
+### [Tamlin](../../Characters/Tamlin.md)
 - Ruler of the court and the dominant political force in the region.
-- Best DM use: patron, possessive protector, unstable ally, or tragic authority figure.
+- Best DM use: absent ruler, patron, possessive protector, unstable ally, tragic authority figure, or the source of a court-wide decline no one can ignore.
 
-### [Lucien vanserra](../Characters/Lucien vanserra.md)
+### [Lucien vanserra](../../Characters/Lucien vanserra.md)
 - Emissary, observer, and one of the easiest ways for players to access court politics.
 - Best DM use: guide, liaison, reluctant ally, or political messenger.
 
-### [Feyre Archeron](../Characters/Feyre Archeron.md)
+### [Feyre Archeron](../../Characters/Feyre Archeron.md)
 - A crucial point-of-view figure if the campaign intersects with the main story.
 - Best DM use: canon anchor, ally, rumor focus, or moving political piece.
 
 ### Estate Steward
 - DM expansion NPC role.
-- The practical administrator who keeps the estate supplied, staffed, and informed.
-- Best DM use: quest giver, bureaucratic obstacle, or discreet fixer.
+- The practical administrator who keeps the estate supplied, staffed, and informed, often compensating for Tamlin's inattention.
+- Best DM use: quest giver, bureaucratic obstacle, discreet fixer, or exhausted caretaker holding failing systems together.
 
 ### Border Huntmaster
 - DM expansion NPC role.
 - Commands scouts, hounds, and patrols near Thornwatch and the forest roads.
-- Best DM use: wilderness patron, tracker, or hard-edged military contact.
+- Best DM use: wilderness patron, tracker, hard-edged military contact, or the person most painfully aware of how under-guarded the roads have become.
 
 ### Blossom Priestess or Garden Keeper
 - DM expansion NPC role.
-- Oversees ceremonial spaces, seasonal rites, and court-facing traditions.
-- Best DM use: lore source, ritual guide, or secret witness.
+- Oversees ceremonial spaces, seasonal rites, and court-facing traditions, often while struggling to hold together what Tamlin no longer does.
+- Best DM use: lore source, ritual guide, secret witness, or the clearest sign that the court's spring magic is no longer being properly maintained.
 
 ### Village Elder or Orchard Master
 - DM expansion NPC role.
@@ -221,24 +222,26 @@ These are **DM-ready businesses** you can drop into Spring Court settlements.
 
 ### Tamlin's Household
 - Guards, servants, stewards, courtiers, and retainers tied directly to estate life.
-- Wants stability, obedience, and preservation of the court's dignity.
+- Wants stability, obedience, and preservation of the court's dignity, even as the household itself thins and frays.
 
 ### Border Scouts
 - Hunters, rangers, ward-keepers, and patrol leaders near the Wall.
-- Wants safety, early warning, and freedom to act quickly.
+- Wants safety, early warning, and freedom to act quickly, because they know centralized protection is no longer enough.
 
 ### Village Commons
 - Farmers, orchard workers, ferrymen, craftspeople, and innkeepers.
-- Wants safety, fair treatment, and relief from noble pressure.
+- Wants safety, fair treatment, and relief from noble pressure, especially in places where the roads and local shrines no longer feel secure.
 
 ### Garden Circle
 - Ceremonial staff, herbalists, groundskeepers, and court artisans.
-- Wants beauty, continuity, and favor within the estate.
+- Wants beauty, continuity, and enough support to keep neglected rites from collapsing entirely.
 
 ## Threats And Tensions
 
 - Border breaches and creatures slipping across old wards.
 - Noble paranoia and overreactions from the estate.
+- Neglected rituals causing wards, gardens, and old protections to twist into hazards.
+- Unguarded roads, undermanned patrols, and villages learning to fend for themselves.
 - Folk resentment hidden beneath gratitude for protection.
 - Smuggling between human lands and fae territory.
 - Curses rooted in old pacts, abandoned shrines, or broken court promises.
@@ -274,5 +277,5 @@ These are **DM-ready businesses** you can drop into Spring Court settlements.
 ## DM Notes
 
 - If you want the Spring Court to feel generous, focus on abundance, hospitality, and natural beauty.
-- If you want it to feel dangerous, focus on control, watched behavior, and the idea that every gift has terms.
+- If you want it to feel dangerous, focus on decaying foliage, creeping vines, neglected protections, absent rulership, unguarded roads, half-kept rituals, watched behavior, and the idea that every gift has terms.
 - This setting works especially well when players are never fully sure whether they are guests, allies, or possessions.

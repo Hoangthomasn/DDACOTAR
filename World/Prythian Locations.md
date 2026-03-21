@@ -39,36 +39,36 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 ### Summer Court
 - A maritime court of shining palaces, warm seas, ports, and island wealth.
 - Ruled by **[Tarquin](../Characters/Tarquin.md)**.
-- See also: **[Summer Court Guide](../Places/Summer Court Guide.md)**.
+- See also: **[Summer Court Guide](../Places/Summer Court/Summer Court Guide.md)**.
 
 ### Autumn Court
 - A forested court of amber leaves, firelit halls, and sharp noble rivalries.
 - Ruled by **[Beron Vanserra](../Characters/Beron Vanserra.md)**.
-- See also: **[Autumn Court Guide](../Places/Autumn Court Guide.md)**.
+- See also: **[Autumn Court Guide](../Places/Autumn Court/Autumn Court Guide.md)**.
 
 ### Winter Court
 - A frozen court of snowfields, ice, isolated strongholds, and survival.
 - Ruled by **[Kallias](../Characters/Kallias.md)**.
-- See also: **[Winter Court Guide](../Places/Winter Court Guide.md)**.
+- See also: **[Winter Court Guide](../Places/Winter Court/Winter Court Guide.md)**.
 
 ### Dawn Court
 - A softer, more mysterious court associated with healing, learning, and new beginnings.
 - Ruled by **[Thesan](../Characters/Thesan.md)**.
-- See also: **[Dawn Court Guide](../Places/Dawn Court Guide.md)**.
+- See also: **[Dawn Court Guide](../Places/Dawn Court/Dawn Court Guide.md)**.
 
 ### Day Court
 - A radiant court tied to sunlight, libraries, scholarship, and elegant power.
 - Ruled by **[Helion Spell-Cleaver](../Characters/Helion Spell-Cleaver.md)**.
-- See also: **[Day Court Guide](../Places/Day Court Guide.md)**.
+- See also: **[Day Court Guide](../Places/Day Court/Day Court Guide.md)**.
 
 ### Night Court
 - A court of shadows, stars, secrecy, and divided public identities.
 - Ruled by **[Rhysand](../Characters/Rhysand.md)** and central to the ACOSF-era setting.
-- See also: **[Night Court Guide](../Places/Night Court Guide.md)**.
+- See also: **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**.
 
 ## Night Court Locations
 
-### Velaris
+### [Velaris](../Places/Night Court/Velaris.md)
 - The hidden City of Starlight, known for beauty, art, and refuge.
 - One of the most important urban settings in the wider world.
 
@@ -76,11 +76,11 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 - A dark subterranean court-city associated with cruelty, fear, and political performance.
 - Useful for intimidation, intrigue, and morally tense diplomacy.
 
-### House of Wind
+### [House of Wind](../Places/Night Court/House of Wind.md)
 - A great mountain residence overlooking Velaris.
 - Ideal for noble politics, training, secrets, and character-focused scenes.
 
-### Moonstone Palace
+### [Moonstone Palace](../Places/Night Court/Moonstone Palace.md)
 - A formal residence used by the rulers of the Night Court.
 - Strong fit for ceremonial scenes and elite court politics.
 
@@ -98,11 +98,11 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 
 ## Summer Court Locations
 
-### Adriata
-- A beautiful coastal city associated with the Summer Court.
+### [Adriata](../Places/Summer Court/Adriata.md)
+- The capital of the Summer Court, a beautiful Mediterranean coastal city associated with sea trade, noble life, and public splendor.
 - Best used for politics, sea trade, festivals, and attacks from sea or shore.
 
-### Summer Court Palace
+### [Summer Court Palace](../Places/Summer Court/Summer Court Palace.md)
 - The seat of Summer Court rule and the center of noble authority.
 - Strong fit for diplomacy, theft, intrigue, and ceremonial encounters.
 
@@ -112,7 +112,7 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 
 ## Spring Court Locations
 
-### [Spring Court Estate](../Places/Spring Court Estate.md)
+### [Spring Court Estate](../Places/Spring Court/Spring Court Estate.md)
 - Tamlin's manor and the main noble seat of the Spring Court.
 - Best used for court intrigue, secrets, and shifting loyalties.
 
@@ -130,6 +130,14 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 
 ## Autumn Court Locations
 
+### [The Forest House](../Places/Autumn Court/The Forest House.md)
+- Main seat of Autumn Court rule and the clearest symbol of Beron's household power.
+- Best used for inheritance conflict, family pressure, and aristocratic menace.
+
+### [Emberhall](../Places/Autumn Court/Emberhall.md)
+- Capital-style seat of the Autumn Court and center of noble hostility, inheritance pressure, and court ritual.
+- Best used for formal dinners, succession conflict, and aristocratic horror.
+
 ### Forest Strongholds
 - Noble holdings and defended estates hidden among the trees.
 - Useful for house politics, ambushes, and legacy-driven conflict.
@@ -139,6 +147,10 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 - Best used for pursuit, exile, monsters, and tense crossings.
 
 ## Winter Court Locations
+
+### [Frosthold](../Places/Winter Court/Frosthold.md)
+- The capital keep of the Winter Court, built for defense, command, and survival.
+- Good for fortress politics, embassy missions, and siege play.
 
 ### Mountain Strongholds
 - Fortified keeps and halls built to survive extreme cold and isolation.
@@ -150,6 +162,14 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 
 ## Dawn Court Locations
 
+### [Dawn Court Palace](../Places/Dawn Court/Dawn Court Palace.md)
+- Ceremonial and political seat of Dawn Court rule, associated with diplomacy, healing authority, and restrained influence.
+- Good for treaty scenes, quiet conspiracies, and court-level ethics.
+
+### [Firstlight](../Places/Dawn Court/Firstlight.md)
+- The capital city of the Dawn Court, associated with bridges, pale towers, diplomacy, and healing influence.
+- Good for research, quiet conspiracies, and treaty work.
+
 ### Healing Halls
 - Centers of restoration, learning, and quiet influence.
 - Good for recovery scenes, hidden lore, and spiritual quests.
@@ -159,6 +179,14 @@ The current campaign baseline is **A Court of Silver Flames**, so locations tied
 - Useful for politics, medicine, research, and diplomatic interludes.
 
 ## Day Court Locations
+
+### [Day Court Palace](../Places/Day Court/Day Court Palace.md)
+- Ceremonial and political seat of Day Court rule, tied to law, revelation, and elite authority.
+- Good for trials, policy conflict, and dangerous truths.
+
+### [Solaris](../Places/Day Court/Solaris.md)
+- The capital city of the Day Court, tied to legal authority, academies, and brilliant public culture.
+- Good for legal intrigue, scholarly factions, and elite patronage.
 
 ### Day Court Palaces
 - Seats of noble authority and refined magical culture.

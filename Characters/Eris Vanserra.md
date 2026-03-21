@@ -32,7 +32,7 @@ Eris Vanserra is a major recurring Autumn Court figure whose motives and loyalti
 ## Connections
 - Son of **[Beron Vanserra](Beron Vanserra.md)**.
 - Brother to **[Lucien vanserra](Lucien vanserra.md)**.
-- Strongly tied to the **[Autumn Court Guide](../Places/Autumn Court Guide.md)**.
+- Strongly tied to the **[Autumn Court Guide](../Places/Autumn Court/Autumn Court Guide.md)**.
 
 ## DM Notes
 - Best used when you want the table to debate whether an NPC is helping, manipulating, or both.

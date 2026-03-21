@@ -32,7 +32,7 @@ Nesta Archeron is one of the defining figures of the **A Court of Silver Flames*
 ## Connections
 - Sister to **[Feyre Archeron](Feyre Archeron.md)** and **[Elain Archeron](Elain Archeron.md)**.
 - Closely tied to **[Cassian](Cassian.md)**, **[Gwyn Berdara](Gwyn Berdara.md)**, and **[Emerie](Emerie.md)**.
-- Strongly connected to the **[Night Court Guide](../Places/Night Court Guide.md)**, the House of Wind, and Valkyrie-centered storylines.
+- Strongly connected to the **[Night Court Guide](../Places/Night Court/Night Court Guide.md)**, the House of Wind, and Valkyrie-centered storylines.
 
 ## DM Notes
 - Best used when you want growth, conflict, and emotional honesty in the same character.

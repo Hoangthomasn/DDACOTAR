@@ -7,7 +7,7 @@ This is the **DM-facing campaign chapter** for the Dawn Court. In the **A Court 
 
 - Seasonal theme: healing, awakening, clarity, and first light.
 - Emotional tone: serene, reflective, courteous, and deceptively influential.
-- Ruling power: **[Thesan](../Characters/Thesan.md)**, High Lord of the Dawn Court, alongside healers, scholars, nobles, and spiritual authorities.
+- Ruling power: **[Thesan](../../Characters/Thesan.md)**, High Lord of the Dawn Court, alongside healers, scholars, nobles, and spiritual authorities.
 - Primary story function: a court of recovery, wisdom, and understated power.
 - Campaign fantasy: river monasteries, mountain dawn temples, healing halls, scholars, and sacred pilgrimages.
 
@@ -62,7 +62,12 @@ The Dawn Court's economy is built on **healing, learning, agriculture, manuscrip
 
 ## Settlements and Sanctuaries
 
-### Firstlight
+### [Dawn Court Palace](Dawn Court Palace.md)
+- Canon-style anchor location.
+- Ceremonial and political seat of Dawn Court rule.
+- Good for mediation, treaty scenes, hidden records, and court-level ethical dilemmas.
+
+### [Firstlight](Firstlight.md)
 - DM expansion capital city.
 - A serene city of bridges, pale towers, and academic courts.
 - Good for diplomacy, research, and subtle conspiracies.
